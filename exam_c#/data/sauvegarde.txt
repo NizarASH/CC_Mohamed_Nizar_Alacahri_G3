@@ -1,3 +1,0 @@
-Livre,59566f7f-97f9-4221-8907-a2c483e20fe4,test1,auteur1,2004,120
-Magazine,228fc904-abe8-42f0-9c25-523032d9dbd1,magazine`1,magazineaut,2004,9
-DocumentPDF,d4838a33-7cd4-49c9-bf46-c63689db6059,pdf1,pdf1,2004,190
